@@ -1,7 +1,7 @@
-export const hookLock = 'H0-2:CU📱⏰06:00+👛0.42→7.31;VO"I slept. AI farmed—1tx broke"🔁which?';
-export const captionLock = 'C:1w white Anton72pt@y78%;🟡№=proof,🔴error=risk';
-export const retentionLock = 'R30:3-6bal/7-8RH"3tx"/9-12@02:00🌉/13-16@03:30claim🚰/17-20@05:00quest✍/21-26RH"🌉revert"/27-30 7.31+"airdrop?"';
-export const seriesCarry = 'S:H/C/R→ep2';
-export const toolChain = 'T:Veo3 9:16/8s×4;ELv3 st½/sim¾;WhisperX;ffmpeg';
+export const hookLock = 'H0-2:CU📱⏰06:00+👛.42→?;VO"I slept. AI farmed—1 tx broke"🔁which tx?';
+export const captionLock = 'C:1word Anton64pt x50%,y76%;🟡№=proof,🔴fail=risk';
+export const retentionLock = 'R:2-5up/6RH3jobs/7-11@02claim/12-15@3:30bridge/16-19@05mint/20RHfail/21-25revert/26-30=7.31+"airdrop?"→0';
+export const toolChain = 'T:Veo3 9:16/8s×4;ELv3 1.08x;WhisperX;CapCut✂1.2s';
+export const seriesCarry = 'S:H/C/R→next';
 
 export const formulaText = [hookLock, captionLock, retentionLock, toolChain, seriesCarry].join('\n');
